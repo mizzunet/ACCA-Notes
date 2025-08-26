@@ -1,0 +1,4 @@
+- Advantages of [[Small and medium sized entities|SME]] standards
+	- Reduced cost
+	- Easy words
+	- All standards in single document

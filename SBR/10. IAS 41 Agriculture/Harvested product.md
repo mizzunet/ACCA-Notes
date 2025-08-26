@@ -1,0 +1,1 @@
+- Harvested product from [[Biological asset]] is measured in [[~ IAS 20 Government grant and assistance overview|IAS20]] ![[Measurement of inventory]]

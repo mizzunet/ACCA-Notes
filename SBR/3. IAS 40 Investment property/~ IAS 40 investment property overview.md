@@ -1,0 +1,11 @@
+---
+aliases:
+  - Investment properties
+  - Investment property
+  - IAS40
+---
+- Definition: [[Definition of IAS 40 Investment property]]
+- Measurement
+	- 1. [[Cost model for accounting IAS 40]]
+	- 2. [[Fair value model for accounting IAS 40]]
+- [[Transfer of PPE to investment property]]

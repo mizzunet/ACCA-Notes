@@ -1,0 +1,3 @@
+- Bribery is offering to **perform activity improperly**
+- Bribe is different from [[Grease money]]
+- There actions can be taken as [[Measures to control bribery]]

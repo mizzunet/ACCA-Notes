@@ -1,0 +1,2 @@
+- This is another [[Strategic choice]] for [[Competitive advantage]] by only focusing on a small number of people
+- The growth with niche strategy is difficult

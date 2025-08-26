@@ -1,0 +1,4 @@
+- Financial liability is accounted in [[Amortised method]] where initially it is recorded on net cash received
+- At year end, in the liability 
+	- The [[Effective interest]] is added 
+	- The actual interest payment reduced

@@ -1,0 +1,1 @@
+- Internally generated [[Intangible asset]] **cannot be capitalised** 

@@ -1,0 +1,4 @@
+- Cloud computing is providing computer service like storage through internet
+- This could eliminate high capital investment locally. 
+- And it can be accessed from anywhere 
+- There are privacy concerns though the data is encrypted

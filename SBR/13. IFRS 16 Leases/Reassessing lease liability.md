@@ -1,0 +1,4 @@
+- Lease [[Liability|liability]] in [[Lease]] contract may change to meet inflation when there is clause for that
+- Therefore, for second year onwards, the lease liability has to be adjusted for the inflation
+- This will lead to increase in lease liability and right of use asset for the amount of change
+- As value of right of use asset is changed, [[Depreciation]] has to recalculated

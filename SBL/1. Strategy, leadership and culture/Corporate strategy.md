@@ -1,0 +1,1 @@
+- Corporate [[strategy]] [[Levels of strategic planning]] looks at what the organisation as a whole want to become

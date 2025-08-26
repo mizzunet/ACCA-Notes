@@ -1,0 +1,9 @@
+- Terms of existing loan are changed
+	- If such changes lead to >10% change in present value between new and old amount discounted at [[Effective interest]] rate  -> **Substantially different**
+		- Derecognise old [[Financial instrument]] 
+		- Recognise new financial instrument with new terms
+			- At the amount of fair value to close the debt
+		- Difference is charged to [[SOPL]] 
+		- Further issue cost is also charged to [[SOPL]] 
+	- If change <10% -> **Not substantially different**
+		- Modify the existing financial instrument in the accounts

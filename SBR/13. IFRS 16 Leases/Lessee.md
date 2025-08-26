@@ -1,0 +1,27 @@
+- Lessee in [[Lease]] is user of the [[Asset]] and pay contribution for it
+- Transactions for lessee are
+	- Lease [[Liability|liability]] 
+		- The amount of contribution to pay the [[Lessor]]. It should **discounted** as the liability is for long term
+		- It can be split into **current and non-current** liability
+			- **Arrears** 
+				- The **closing balance of next year** is non-current liability in current year
+				- **Rest** is current liability
+			- **Advance**
+				- Next year payment is current liability 
+				- Rest is non-current liability 
+	- Initial deposit
+		- Initial deposit. Cannot be recovered
+		- This is included in right of use, but not in Lease liability as this amount is prepaid
+	- Right of use
+		- Right of use is initial deposit + lease liability
+	- [[Depreciation]] 
+		- The right of use should be depreciated over the contract period
+	- Finance cost on compounding
+		- The lease liability has to compounded at year end which raises finance cost
+	- Payment of contribution 
+		- Payment of contribution at year end reduces the lease liability. 
+		- **Advance** payment reduces before compounding 
+		- **Arrear** payment reduced after compounding 
+	- Presentation in FS
+		- Lease liability and right of use are shown in [[SOFP]] 
+		- Finance cost and depreciation is shown in [[SOPL]] 

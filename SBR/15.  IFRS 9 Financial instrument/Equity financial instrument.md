@@ -1,0 +1,1 @@
+- Equity is [Financial instrument](app://obsidian.md/Financial%20instrument) that give one entity [Financial asset](app://obsidian.md/Financial%20asset) and another equity

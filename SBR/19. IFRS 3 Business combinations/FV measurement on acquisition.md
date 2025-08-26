@@ -1,0 +1,2 @@
+- All assets and liabilities should be remeasured at [[Fair value]] 
+- The fair value gain has to be added to NCA and Equity (Parent's share only) in [[Consolidated SOFP]] 

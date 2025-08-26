@@ -1,0 +1,12 @@
+- Porter's diamond assesses the **opportunities and threats** which are present a different country **before making investments**
+	- On the other hand [[PESTEL]] analyses the current situation **after** the **business** has already been **established** in a economy
+- **Four** principals to analyse competitiveness of nation
+	- 1. **Factor** conditions
+		- Factor conditions means availability resources which are required to do business in the country such as skilled labour, machinery, raw materials etc
+	- 2. **Demand** conditions 
+		- If there is large demand for the product
+	- 3. Related and **supporting industry**
+		- The existence of related industry to support the business 
+	- 4. **Firm strategy, structure and rivalry**
+		- Local conditions affect [[Strategy]] and structure of organisation
+		- [[Ex.]] Friday being week off for GCC countries

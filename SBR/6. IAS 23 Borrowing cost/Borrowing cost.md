@@ -1,0 +1,4 @@
+- Borrowing cost is the interest or other [[Expense|expenses]] incurred on fund borrowing
+- Such borrowing cost on [[Qualifying asset]] can be capitalised on **period of construction**
+	- Though, the interest incurred outside period construction is expensed to [[SOPL]]
+- Borrowing can be specific or general

@@ -1,0 +1,1 @@
+- CSR [[strategy]] is [[CSR]] plans of the organisation

@@ -1,0 +1,5 @@
+- Identify strength, weakness, opportunities and threats using [[SWOT analysis]] and
+	- **SO**: Use strength to avail opportunities 
+	- **WO**: Overcome weakness to avail opportunities 
+	- **ST**: Use strength to overcome threats
+	- **WO**

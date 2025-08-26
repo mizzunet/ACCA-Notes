@@ -1,0 +1,8 @@
+- A project is **one-off non-routine** activity that has a
+	- Beginning and end
+	- Clear objectives
+	- Within time, cost and quality
+- Components of a project
+	- Scope
+	- Timeline
+	- Cost

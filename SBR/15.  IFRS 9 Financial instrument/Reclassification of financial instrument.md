@@ -1,0 +1,7 @@
+- The method of accounting can be changed for [[Debt financial instrument]] but not for [[Equity financial instrument]] 
+- [[FVSOPL]] <--> [[FVOCI]] not possible since both are in fair value, hence it is not possible not in debt or equity instrument 
+- Reclassification can be in between: [[Amortised method]] <--> [[FVOCI]]/[[FVSOPL]] 
+	- Amortised method --> FVOCI/FVSOPL
+		- Remeasure the financial asset on fair value and account the gain or loss according to it's category
+	- FVOCI/FVSOPL --> Amortised method
+		- Last fair value is taken as initial value in amortised method 

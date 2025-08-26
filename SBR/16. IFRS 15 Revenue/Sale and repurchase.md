@@ -1,0 +1,12 @@
+- Where entity sell an [[Asset]] but retain right to repurchase the asset in future
+- Sale and repurchase can **three** ways
+	- 1. Forward
+		- An obligation to repurchase 
+	- 2. Call option
+		- Right to repurchase 
+	- 3. Put option
+		- Customer can request for repurchase 
+- Recording as [[Liability]] 
+	- If repurchase amount is **more than** original selling price (*as the excess is finance cost in a loan*)
+- Recoding as [[Lease]] 
+	- If repurchase amount is **less than** original selling price 

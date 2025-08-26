@@ -1,0 +1,1 @@
+- Business [[strategy]] [[Levels of strategic planning]] examines each individual business unit

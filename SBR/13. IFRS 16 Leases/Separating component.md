@@ -1,0 +1,3 @@
+- When [[Lease]] contract says the [[Lessee]] to pay both contribution and maintenance cost
+- Out of total payment, contribution is separated and found out the PV for lease [[Liability|liability]] and right of use
+- Maintenance is charged at year end as [[Expense|expense]]. It does not affect lease lability or right of use

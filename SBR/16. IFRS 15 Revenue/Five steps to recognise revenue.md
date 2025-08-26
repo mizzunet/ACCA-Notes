@@ -1,0 +1,35 @@
+- There are **five** steps to be considered for recognising [[Revenue]] 
+	- 1. Identify the contract
+		- Contract is agreement between two parties both having rights and obligations
+		- Criteria
+			- Both parties approved
+			- Payment should be identified
+			- Payment is probable
+			- Risk and rewards should transferred
+	- 2. Identify the performance obligation from contract
+		- Performance obligation is promise of proving goods or service in exchange of consideration
+		- Warranty
+			- Normally, warranty should be treated as [[Provision]], not [[Revenue]] 
+			- But if warranty is separately sold, then warranty can be [[Revenue]] and performance obligation 
+		- Principal and agent businesses
+			- Principal business in the one producing goods or providing services
+			- Agent is intermediary for products or services
+	- 3. Determine transaction price
+		- Transaction price is consideration in exchange of goods or services
+		- **Four** types of transaction price 
+			- I. Non-cash consideration
+				- The transaction price is the [[Fair value]] at date
+			- II. Variable consideration 
+				- When consideration includes  additional payment for certain condition met
+				- Transaction price is assured payment + expected value of additional payment
+			- III. Considering payable to customers
+				- [[Ex.]] penalty
+				- It should be reduced from [[Revenue]]
+			- IV. Financing component
+				- Financing component is sale but payment is more than after one year, unlike credit sale which is before one year
+				- It has to discounted on which [[Revenue]] and receivables are recorded
+				- At year, the receivables should be compounded making 'Finance [[Income]]'
+	- 4. Allocate transaction price into performance obligation 
+		- The consideration has to be allocated to performance obligations based on standalone price when sold separately 
+	- 5. Recognise [[Revenue]] performance obligation satisfied
+		- Recognised when performance obligations satisfied 

@@ -1,0 +1,12 @@
+- [[Share based payment]] can have conditions to be fulfilled for settlement
+- Conditions can be two types
+	- 1. Service condition
+		- The condition of working for a number of years
+	- 2. Performance condition 
+		- Other than service condition, a performance condition of archived specific performance may be included
+		- Performance condition can be two types
+			- A. Market based condition 
+				- Condition that share price to reach a level
+			- B. Non-market based condition 
+				- Other than market based condition
+				- [[Ex.]] profit, [[EPS]]

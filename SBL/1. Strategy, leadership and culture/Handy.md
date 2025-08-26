@@ -1,0 +1,15 @@
+- Handy states that [[Culture|culture]] is the way things done in organisation. It could 'good' or 'bad'
+- There are four types of [[Culture|culture]]
+	- 1. Power culture
+		- Seen on small organisations
+		- A **single person(owner) decides** everything in the organisation 
+	- 2. Role culture
+		- Proper roles would be assigned to people in organisation 
+		- There would be [[Hierarchy|hierarchy]] and responsibilities
+	- 3. Task culture
+		- Seen on **project** oriented organisations
+		- People would be **flexible** in the organisation to finish the task
+	- 4. Person culture
+		- Seen in professional oriented organisation 
+		- The organisation **depend on the professionals**
+- Related writers: [[Schein]], [[Hofstede]] 

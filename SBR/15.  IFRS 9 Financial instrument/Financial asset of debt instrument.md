@@ -1,0 +1,12 @@
+- Financial asset for [[Debt financial instrument]]  is accounted in **three ways based on intention** for the financial asset
+	- 1. Intention to hold: [[Amortised method]]
+		- Initially recorded as net cash paid (including issue cost, if any, i.e. capitalised)
+		- At year end, add [[Effective interest]] and reduce interest received
+	- 2. Intention to hold but may sell on higher return: [[FVOCI]]
+		- Initially recorded as net cash gone (including issue cost, if any, i.e. capitalised)
+		- At year end, add [[Effective interest]] and reduce interest received
+		- Then, remeasure the asset in fair value but gain sent through [[Other comprehensive income|OCI]] 
+	- 3. Sell loan note (**Default**): [[FVSOPL]]
+		- Initially recorded as cash paid but **issue cost is ignored** instead it is charged to [[SOPL]] as the financial asset is t**o sell in short term**, i.e. expensed
+		- At year end, reduce interest received, **cannot use effective interest** as it **cannot receive premium** at the end as the asset is to sell in short term
+		- Then, remeasure the asset in fair value but gain sent through [[SOPL]]

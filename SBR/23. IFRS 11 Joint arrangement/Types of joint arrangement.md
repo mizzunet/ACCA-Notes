@@ -1,0 +1,3 @@
+- There are two types of [[Joint arrangement]] 
+	- 1. [[Joint operation]]
+	- 2. [[Joint venture]]

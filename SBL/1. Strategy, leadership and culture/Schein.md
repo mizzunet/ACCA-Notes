@@ -1,0 +1,15 @@
+- Schein states that the [[Culture|culture]] in an organisation is similar to the owners
+- There are three levels in [[Culture|culture]]
+	- 1. Artifacts
+		- **Tangible** things in organisation
+		- [[Ex.]] uniforms, infrastructure
+	- 2. Espoused values
+		- **Values** of the originations
+			- Do and don'ts
+			- Rules
+			- Policy
+		- [[Ex.]] rule to not to smoke
+	- 3. Shared basic assumptions
+		- **Intangible** things in organisation
+		- [[Ex.]] respect, behaviours
+- Related writers: [[Handy]], [[Hofstede]] 

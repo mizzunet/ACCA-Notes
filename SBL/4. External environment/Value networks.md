@@ -1,0 +1,1 @@
+- Value network is inter organisational relationships that are necessary to create a product or service such as suppliers, customers, other servicing business etc

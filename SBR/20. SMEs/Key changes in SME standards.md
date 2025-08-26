@@ -1,0 +1,9 @@
+- [[Borrowing cost]] is always charged to [[SOPL]] 
+- [[Research and development cost]] are always charged to [[SOPL]] 
+- [[Depreciation]] and [[Amortisation]] estimates need not be reviewed annually, only required when there is indication
+- If unable to make reliable useful life of [[Intangible asset]], assume useful life as **ten years**
+- [[Goodwill]] is amortised over estimated useful which cannot exceed **ten years**
+- On disposal of [[Foreign subsidiary]], cumulative exchange gain in [[Other comprehensive income|OCI]] cannot be transferred to [[SOPL]] 
+- [[Associate]]s can be measured in both equity method and [[Fair value]] method
+- [[Financial asset of equity instrument]] in [[FVOCI]] method only
+- [[Financial asset of debt instrument]] at [[Amortised method]] only

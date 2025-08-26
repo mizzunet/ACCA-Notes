@@ -1,0 +1,2 @@
+- Disadvantages of [[Small and medium sized entities|SME]] standards
+	- 1. Cannot compare with full IFRS companies

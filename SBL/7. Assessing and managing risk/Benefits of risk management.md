@@ -1,0 +1,6 @@
+- Minimise losses, maximise opportunity
+- Better utilisation of resources
+- Better cost control
+- Improved contingency planning
+- Fewer impact for unwelcome surprises
+- Few disruption of operations

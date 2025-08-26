@@ -1,0 +1,12 @@
+- Related parties are certain parties to whom entity transact with where there is high possibility for [[Fraud]] 
+	- 1. Transaction to subsidiary
+	- 2. Transaction with subsidiary of subsidiary
+	- 3. Transaction with [[Associate]] 
+	- 4. Traction with family member of key management personnel
+- Certain disclosures are required for transaction with related parties 
+	- 1. Nature of relationship
+	- 2. Description of transaction 
+	- 3. Amount in the transaction 
+	- 4. Outstanding receivables balances off
+	- 5. Any allowances made
+	- 6. Any amount written

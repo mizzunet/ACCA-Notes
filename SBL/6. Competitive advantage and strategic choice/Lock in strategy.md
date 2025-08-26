@@ -1,0 +1,2 @@
+- Lock-in [[Strategy]] for [[Competitive advantage]]  achieved in market by the company being the **introducer of the product** in the market
+- Then the product becomes industry standard

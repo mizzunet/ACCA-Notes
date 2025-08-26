@@ -1,0 +1,1 @@
+- Currency in which entity entity prepares FS

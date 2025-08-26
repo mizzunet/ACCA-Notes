@@ -1,0 +1,2 @@
+- Discontinued operation is line of business discontinued or subsidiary purchased for resale
+- The revenues and expenses of discontinued operation should be shown on [[SOFP]] separately under "Discontinued operations"

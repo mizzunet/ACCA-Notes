@@ -1,0 +1,4 @@
+- Ideal steps to bring major change in [[culture]]
+	- 1. **Understand** the **existing** culture 
+	- 2. **Convince power people**
+	- 3. 

@@ -1,0 +1,5 @@
+- There are four stages for industry similar to [[Product life cycle]]
+- 1. **Introduction**: None to few competitors 
+- 2. **Growth**: Many new entrants into industry
+- 3. **Maturity**: Competition at its peak, weak players exist
+- 4. **Decline**: Few left, majority exists

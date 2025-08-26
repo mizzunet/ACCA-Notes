@@ -1,0 +1,3 @@
+- Normally impairment test is carried down when there is [[Indication for impairment]] in [[Asset|Assets]] 
+- Impairment test is finding out the recoverable amount of the asset. Amount can be recovered out a asset is either by using or selling the asset
+	- ![[Recoverable amount]]

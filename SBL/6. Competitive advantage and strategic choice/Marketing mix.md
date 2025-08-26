@@ -1,0 +1,31 @@
+-  When a new product is launched, we have to decide the P's of the product
+- 7P's #mnemo 
+	- 1. **Product**
+		- Product can be decided by market research
+		- The product needs to stand out from it's rivals which can be
+			- Product's sustainability
+			- Durability
+			- Packaging
+			- After sales service
+	- 2. **Price**
+		- The price should set based on (4C's) #mnemo 
+			- cost
+			- competitor's price
+			- customer's affordability
+			- company's objective
+	- 3. **Promotion**
+		- Advertise the product by marketing
+		- Marketing [[Strategy]] can be 
+			- a. Push strategy
+				- Advertise the most to customer 
+			- b. Pull strategy
+				- Customers attracted to our products by word of mouth
+	- 4. **Place**
+		- How the product to be sold? Online? Offline? Directly?
+	- 5. **People**
+		- Employees that those interact customers
+	- 6. **Process**
+		- The overall of process of developing, introduction etc
+	- 7. **Physical evidence**
+		- Physical evidence particularly for service provision like certificate
+		- 

@@ -1,0 +1,9 @@
+- A company can grow in multiple ways
+	- 1. **Market development**
+		- Entered into **new market** with **existing products**
+	- 2. **Market penetration**
+		- Increase market share in **existing markets** with **existing products** 
+	- 3. **Product development** 
+		- Develop a **new product** in **existing market**
+	- 4. **[[Diversification]]**
+		- Develop a **new product** and introduce in a **new market**

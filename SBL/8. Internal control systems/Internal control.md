@@ -1,0 +1,13 @@
+---
+aliases:
+  - Internal controls
+---
+- Internal control can be
+	- a. Preventive
+		- Best
+	- b. Detective
+	- c. Corrective
+		- Worst
+- Advantages of internal controls ![[Advantages of internal controls]]
+- Components of internal controls ![[Components of internal controls]]
+- Why internal control fails sometimes ![[Why internal control fails sometimes]]

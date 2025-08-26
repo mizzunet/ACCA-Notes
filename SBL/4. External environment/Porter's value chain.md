@@ -1,0 +1,39 @@
+- Porter's value chain describes the **activities** around an organisation to make **most valuable product or service** or to have **competitive advantage**
+- Value chain
+	- A. **Primary** activities 
+		- 1. **Inbound logistics**
+			- Bringing the **raw materials into warehouse**
+			- This activity can be improved by
+				- minimum delivery cost
+				- minimum cost to store the material
+				- store safely
+		- 2. **Operations**
+			- Turning **raw materials into products** (production)
+			- This activity can be improved by
+				- efficient labour
+				- latest technology 
+				- minimum wastage
+		- 3. **Outbound logistics** 
+			- Transferring finished goods to storage facilities
+			- This activity can be improved by
+				- good packaging
+				- minimum transportation cost
+		- 4. **Marketing and sales**
+			- Promotions or advertisement of the product
+			- This activity can be improved by
+				- good sales team
+				- good marketing techniques
+		- 5. **Service**
+			- After sales service
+	- B. **Secondary**/Support activities 
+		- 6. **Procurement**
+			- Purchasing raw materials and sourcing(looking for) suppliers
+			- This activity can be improved by
+				- bargaining for price
+				- high quality raw material
+		- 7. **Human resource management**
+			- A good HR team for identifying and retaining efficient skilled labour
+		- 8. **Technology development**
+			- Up to date technology could improve processes within organisation 
+		- 9. **Firm infrastructure**
+			- Overall structure of a company

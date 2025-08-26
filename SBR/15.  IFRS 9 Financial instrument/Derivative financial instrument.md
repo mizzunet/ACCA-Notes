@@ -1,0 +1,2 @@
+- Derivative is a [[Financial instrument]] raising [[Financial asset of debt instrument]] and [[Financial liability]] 
+- Derivative is measured at [[FVSOPL]], i.e. transaction cost is charged to [[SOPL]] and it is remeasured at fair value at reporting date recording gain/loss in [[SOPL]] 

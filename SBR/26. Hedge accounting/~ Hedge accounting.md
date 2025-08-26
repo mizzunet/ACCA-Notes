@@ -1,0 +1,19 @@
+- Hedge accounting is 
+- Elements in hedging
+	- Hedge item
+		- The risky item which need to be hedged
+			- 1. Recognised assets or [[Liability|liabilities]] 
+			- 2. Future organisation commitment ([[Ex.]] to buy shares in future)
+			- 3. Future cashflow
+	- Hedging instrument 
+		- The item through which the risk is managed
+		- It could be derivates ([[Ex.]] future, option etc) or non-derivate ([[Ex.]] gold)
+- Hedge accounting methods
+	- 1. [[Fair value]] hedge accounting for recognised asset or liability and firm commitment
+		- At year end, hedge instrument should be remeasured at fair value and the gain or loss should be accounted in
+			- [[SOPL]] in most cases
+			- [[Other comprehensive income|OCI]] if the hedge item is OCI item ([[Ex.]] [[FVOCI]] )
+	- 2. Cashflow hedge accounting
+		- The future cash flow cannot be show in FS while the hedging instrument can be recognised 
+		- The fair value gain or loss is instrument is accounted in OCI as they are unrealised
+			- but any gain excess of probable future cashflow is accounted in [[SOPL]] as they are realised

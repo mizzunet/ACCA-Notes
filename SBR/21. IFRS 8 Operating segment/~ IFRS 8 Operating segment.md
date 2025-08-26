@@ -1,0 +1,5 @@
+- Financial statements are aggregated information which can make them of limited use for [[Stakeholders]] who want to understand more of the entity. Also, larger entities often have wide range of products or services
+- Therefore, IFRS 8 requires certain entities to disclose information of each [[Operating segments]] that will enable users to evaluate performance of each operating segments
+	- That would be consist of breakdown of revenue, profit and assets (concerned areas)
+- [[Criteria for operating segment for separate disclosure]]
+- [[Aggregation of segments]]

@@ -1,0 +1,3 @@
+- It's the duty of agents on trust of principal that agent would work in the best interest of principal
+- And that the agents avoid any [[Agency conflict]] 
+- This duty can be legal or ethical

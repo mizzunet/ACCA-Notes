@@ -1,0 +1,18 @@
+- The [[Asset|Assets]], [[Liability|liabilities]], [[Income|incomes]] and [[Expense|expenses]]  should be translated from foreign subsidiary on consolidation
+- Incomes and expenses -> at rate of transaction date or average rate
+- Assets and liabilities -> Closing rate
+- Working notes
+	- Items in working notes are also translated
+	- WN2
+		- Net assets at DOA -> Opening rate
+		- Net assets at DOR -> Closing rate
+		- Post acquisition profit -> Average rate
+		- There may be unrealised exchange gain to be shown in [[Other comprehensive income|OCI]] which should be split between [[NCI]] and parent's OCI
+	- WN3
+		- [[Goodwill]] at DOA -> Opening rate
+		- [[Goodwill]] at DOR -> Closing rate
+		- There may be unrealised exchange gain to be shown in [[Other comprehensive income|OCI]] which should be split between [[NCI]] and parent's OCI
+	- WN4
+		- NCI at DOA -> Opening rate
+		- Add translated post acquisition profit and exchange gain
+	- WN

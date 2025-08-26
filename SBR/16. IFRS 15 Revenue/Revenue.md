@@ -1,0 +1,2 @@
+- Revenue is main income from ordinary activities of an entity
+- ![[Five steps to recognise revenue]]

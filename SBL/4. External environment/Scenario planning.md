@@ -1,0 +1,2 @@
+- The complexity of [[External environment]] makes it difficult to predict the future
+- Scenario planning constructing possible future changes in external environment and develop plan based on such possible changes

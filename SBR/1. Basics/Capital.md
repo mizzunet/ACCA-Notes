@@ -1,0 +1,2 @@
+- Capital is owner's contribution to business
+- Drawings is owner's withdrawal for personal use

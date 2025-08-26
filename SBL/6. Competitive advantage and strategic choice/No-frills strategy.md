@@ -1,0 +1,2 @@
+- Generic [[Competitive advantage]] [[Strategy]] for attracting customers by product/service is in the market for **low price with basic features**
+- This is unlike [[Cost leadership]] which is reducing the cost with/without compromising features in the product/service

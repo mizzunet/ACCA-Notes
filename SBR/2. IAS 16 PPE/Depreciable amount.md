@@ -1,0 +1,1 @@
+- The amount at which the asset is [[Depreciation|depreciated]] in a period

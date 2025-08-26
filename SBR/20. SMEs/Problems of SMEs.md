@@ -1,0 +1,4 @@
+- There are certain problems having standards for [[Small and medium sized entities|SMEs]] 
+	- 1. Difficult define SMEs
+	- 2. Cannot compare full IFRS following company to SMEs
+	- 3. Cost of transition to full IFRS when company ceases to qualify SMEs

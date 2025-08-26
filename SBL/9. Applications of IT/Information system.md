@@ -1,0 +1,10 @@
+- Information systems include
+	- Transaction processing system (TPS)
+		- Records each and every transaction that occurs daily
+	- Management information system (MIS)
+		- Summarised form of TPS
+	- Decision system (DSS)
+		- 
+	- Executive information system (EIS)
+		- 
+- Information system are protected by [[Computer controls]]

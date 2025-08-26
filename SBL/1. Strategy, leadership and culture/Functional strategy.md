@@ -1,0 +1,1 @@
+- Functional [[strategy]] is a [[Levels of strategic planning]] relate to functional operational/departments within an organisation like purchasing, marketing, HR etc

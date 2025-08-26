@@ -1,0 +1,1 @@
+- Qualifying asset is **constructive** type of asset

@@ -1,0 +1,5 @@
+- [[Internal control]] in a organisations for
+	- Reduce fraud & errors
+	- Smooth operations
+	- Financial reporting
+	- Compliance with laws & regulations

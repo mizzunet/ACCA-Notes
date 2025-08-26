@@ -1,0 +1,5 @@
+- This one of the model to account [[~ IAS 40 investment property overview|Investment properties]]
+- At each year end, the investment property is valued at fair value
+	- The gain or loss is shown in [[SOPL]]
+	- **No [[Depreciation]] **
+- Related model: [[Cost model for accounting IAS 40]]

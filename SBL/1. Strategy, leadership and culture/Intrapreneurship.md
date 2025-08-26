@@ -1,0 +1,8 @@
+- It is **application** of [[Entrepreneurship|entrepreneurship]] principles **within organisation**
+- Leaders influence and promote employee work out-of-the box for the organisation
+- Intrapreneurship can be implemented by
+	- Giving employees 
+		- **decision** making **authority**
+		- take **risks**
+	- **Remove [[hierarchy]]** within organisation 
+- Related: [[Entrepreneurship]] 

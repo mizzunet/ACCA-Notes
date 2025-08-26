@@ -1,0 +1,1 @@
+- Expected [[Credit loss of financial asset]]  is expected value of all cash flow loss discounted at [[Effective interest]] rate

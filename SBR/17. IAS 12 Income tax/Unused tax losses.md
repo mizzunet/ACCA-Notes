@@ -1,0 +1,1 @@
+- [[Deferred tax]] [[Asset]] can recognised if entity having unused tax losses and profit is probable in future against which the unused losses can be set against

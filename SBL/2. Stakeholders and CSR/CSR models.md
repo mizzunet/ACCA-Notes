@@ -1,0 +1,4 @@
+- There are three [[CSR]] models for CSR approaches
+	- 1. [[Carol's CSR pyramid]]
+	- 2. [[CSR intersecting circles]]
+	- 3. [[CSR concentric circles]]

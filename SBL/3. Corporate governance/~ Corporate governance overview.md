@@ -1,0 +1,5 @@
+- [[Corporate governance]]
+	- Types
+		- 1. [[Rules-based corporate governance]]
+		- 2. [[Principles-based corporate governance]]
+	- [[Features of strong corporate governance environment]]

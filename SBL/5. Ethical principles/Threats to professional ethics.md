@@ -1,0 +1,12 @@
+- There are some threats to [[Professional code of ethics for ACCA]]
+- Threats (SIFAS) #mnemo 
+	- 1. Self-interest
+		- Having a personal interest with the decision
+	- 2. Intimidation
+		- Threatened or blackmailed to do some tasks
+	- 3. Familiarity
+		- Personal relationship with the company
+	- 4. Advocacy
+		- Threats when one promote/advocate the company and not changing opinion when needed
+	- 5. Self-review
+		- Reviewing the work the we had done earlier by ourselves

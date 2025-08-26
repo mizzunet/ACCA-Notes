@@ -1,0 +1,17 @@
+- A [[Lease]] is finance lease if all of the risks and rewards of underlying [[Asset]] is transferred to [[Lessee]]
+- Criteria to be met to become finance lease
+	- 1. Lessee has **option to purchase** the asset for **less than the fair value**
+	- 2. The lease term is **major part of economic life** of the asset
+	- 3. At beginning, the PV of lease [[Liability|liability]] is substantially equal to fair value 
+	- 4. [[Lessor]] has to major modifications while lessee has only to pay maintenance
+	- 5. Lessee will compensate lessor for cancellation of the lease 
+	- 6. Gains or losses are for lessor
+	- 7. When lessee has option to use in period after contract, as secondary period, for lower rent
+- Accounting treatment
+	- Investment in receivable
+		- The leased asset cannot be shown in lessor's [[SOFP]] and therefore no [[Depreciation]]
+		- Instead, 'investment in receivable' is shown
+	- Interest income
+		- At year end the 'investment in receivable' is compounded which is an income
+	- Receipt of lease payment
+		- Receipt of lease payment reduces the 'investment in receivable'

@@ -1,0 +1,7 @@
+- Suitability, Feasibility and Acceptability (SFA) framework is used for [[Strategy evaluation]] to **evaluate** a **'proposed [[Strategy]]'**
+- 1. **Suitability** (external factors) 
+	- Is it in line with **company's objectives**?
+- 2. **Feasibility** (internal factors)
+	- If company has enough **resources** for it?
+- 3. **Acceptability** (shareholders' POV)
+	- Are shareholders okay with it as it increase their wealth (**NPV**)?

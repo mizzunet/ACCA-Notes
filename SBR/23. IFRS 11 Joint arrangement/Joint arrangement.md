@@ -1,0 +1,2 @@
+- Joint arrangement are arrangement where two or more parties have joint/equal control
+- [[Types of joint arrangement]]

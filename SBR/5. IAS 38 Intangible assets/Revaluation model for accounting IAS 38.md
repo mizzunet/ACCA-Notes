@@ -1,0 +1,2 @@
+- Exactly like [[Revaluation model for accounting IAS 16]], this model is to account [[~ IAS 38 Intangible assets overview|IAS38]]
+- ![[Revaluation model for accounting IAS 16]]

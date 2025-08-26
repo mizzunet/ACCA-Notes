@@ -1,0 +1,4 @@
+- Stakeholders claims what [[Stakeholders]] demand from organisation
+- They are **two** types of claims
+	- 1. Direct claims: Claims by **stakeholders** who can **directly demand** to the organisation 
+	- 2. Indirect claims: Claims by **stakeholders** who **cannot demand** concerns **directly** 

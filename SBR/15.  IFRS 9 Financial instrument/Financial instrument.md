@@ -1,0 +1,4 @@
+ - Financial instrument is any contract that gives [[Financial asset of debt instrument]] for an entity and [[Financial liability]] or equity for another entity
+ - Finance instrument is used to raise funds. It can be two
+	 - 1. [[Debt financial instrument]]
+	 - 2. [[Equity financial instrument]]

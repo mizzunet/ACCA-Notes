@@ -1,0 +1,10 @@
+- [[Stakeholders]] for a project are
+	- Project sponsor
+		- Person who present the project to board
+	- Project manager
+	- Project team
+	- Users/concerned department
+	- Customers
+	- Suppliers
+	- Government
+	- Society

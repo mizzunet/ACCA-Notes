@@ -1,0 +1,5 @@
+- When employer **guarantees** a level of benefit at retirement, entity may have to pay extra to meet promised level
+	- [[Ex.]] 10% of salary at time of retirement 
+- The amount contribution [[Liability|liability]], which is at present value, is calculated by experts, actuaries
+- Entity must invest in asset which the entity must only use for pension payment
+	- Sometimes, there could be plan deficit (when obligation > asset) or surplus (when asset > obligation)

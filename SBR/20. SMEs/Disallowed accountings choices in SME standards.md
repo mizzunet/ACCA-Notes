@@ -1,0 +1,9 @@
+- [[Intangible asset]] and [[~ IAS 16 PPE overview|PPE]] 
+	- Only cost model is allowed
+	- Revaluation model is disallowed
+- [[~ IAS 40 investment property overview|Investment property]] 
+	- Only [[Fair value]] model is allowed 
+	- Cost model is allowed only when fair value is not available
+- [[Goodwill]] 
+	- Only full goodwill method is allowed 
+	- Partial goodwill method is disallowed

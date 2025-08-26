@@ -1,0 +1,9 @@
+- NCA held for sale is non-current [[Asset]] recovered through sale transaction rather than continue use
+- There are [[Criteria for NCA to be held for sales]] to be satisfied to turn NCA into NCA held for sale
+- NCA should be valued 
+	- at lower of
+		- [[Carrying amount]] or
+		- $FV - Cost\ to\ sell$
+	- If $FV - Cost\ to\ sell$ less than carrying amount, there will be [[Impairment loss]] for [[SOPL]] 
+- No [[Depreciation]] for NCA held for sale
+- NCA is shown under current assets in [[SOFP]]

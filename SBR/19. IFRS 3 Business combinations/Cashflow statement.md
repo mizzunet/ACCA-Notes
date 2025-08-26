@@ -1,0 +1,9 @@
+- Statement of cashflow has be prepared since [[SOPL]] doesn't indicate the cash the company holds. 
+- Reasons for the discrepancy of profit and cash are
+	- 1. [[SOPL]] is based on accrual basis
+	- 2. Non-cash transactions
+- There three activities in which the statement is prepared
+	- 1. Operating activities  (day-to-day)
+	- 2. Investing activities (sale or purchase of non-current assets)
+	- 3. Financing activities (Fund raising thru equity or debt)
+- It is made out of [[SOPL]], [[SOFP]] of current and previous years

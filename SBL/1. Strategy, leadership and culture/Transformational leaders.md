@@ -1,0 +1,3 @@
+- Transformational leaders whom the employees follow by inspired by the vision of the leaders
+- Called 'Visionary leaders'
+- Related: [[Transactional leaders]] 

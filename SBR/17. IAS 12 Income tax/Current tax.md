@@ -1,0 +1,2 @@
+- Current year tax is paid on next after completing preparation of FS
+- Therefore, a [[Provision]] for the tax payment should be accounted in current year making a 'Tax expense' charged in [[SOPL]] 

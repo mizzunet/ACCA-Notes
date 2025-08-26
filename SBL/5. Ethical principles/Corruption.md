@@ -1,0 +1,1 @@
+- Corruption is deviation from honest behaviour

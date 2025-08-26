@@ -1,0 +1,3 @@
+- [[Asset]] is said to be impaired when it's [[Recoverable amount]] is reduced.
+- It can be found out by [[Impairment test]] and it must be carried down when there is **[[Indication for impairment]]**
+- After the asset is impaired, new [[Depreciation]] has to calculated based on remaining useful life

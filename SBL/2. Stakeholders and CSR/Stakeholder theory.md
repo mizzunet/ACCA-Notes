@@ -1,0 +1,3 @@
+- Stakeholder theory states that all [[Stakeholders]] are important not just shareholders
+- [[Mendelow's matrix of stakeholders]] helps how can organisation prioritise the needs of stakeholders 
+- There are **two** [[Types of views under stakeholder theory]]

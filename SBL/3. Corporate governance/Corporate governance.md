@@ -1,0 +1,5 @@
+- Corporate governance is guideline is to run company smoothly
+- There are **two** types of corporate governance
+	- 1. [[Rules-based corporate governance]]
+	- 2. [[Principles-based corporate governance]]
+- There are [[Features of strong corporate governance environment]]

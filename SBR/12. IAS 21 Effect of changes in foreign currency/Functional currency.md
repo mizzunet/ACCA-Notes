@@ -1,0 +1,2 @@
+- The currency in which the entity economic activity operates
+- ![[Factors that decide functional currency]]

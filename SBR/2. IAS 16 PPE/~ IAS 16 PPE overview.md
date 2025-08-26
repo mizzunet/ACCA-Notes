@@ -1,0 +1,14 @@
+---
+aliases:
+  - PPE
+  - IAS16
+---
+- Definition: [[Definition of IAS 16 PPE]]
+- Recognition: [[IAS 16 PPE - Recognition criteria]] 
+- Measurement: [[IAS 16 PPE - Measurement]]
+- [[Depreciation]] methods
+- Accounting
+	- 1. [[Cost model for accounting IAS 16]]
+	- 2. [[Revaluation model for accounting IAS 16]]
+- [[Disposal of PPE]]
+- [[Transfer of investment property to PPE]]

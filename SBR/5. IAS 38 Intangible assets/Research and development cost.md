@@ -1,0 +1,4 @@
+- Research cost are cost for **investigation for the idea**
+- Development costs are costs for **using the idea for production**
+- Research cost should be written off and development cost can be capitalised as [[Intangible asset]]  only it met the [[Criteria for capitalising R&D costs]] 
+- [[Amortisation]] of development cost should be started only after the **production is started**

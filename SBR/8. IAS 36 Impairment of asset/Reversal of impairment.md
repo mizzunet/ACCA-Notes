@@ -1,0 +1,10 @@
+- Later, finding out that the impaired [[Asset]] has not impaired actually. The [[Impairment of asset]] was due to wrong assumption
+- Asset following [[Cost model for accounting IAS 16]] 
+	- The expensed [[Impairment loss]] has to reversed in [[SOPL]] as "Reversal of impairment" income and increase the value of asset
+		- But the reversal and increase in value of asset to the extent that the [[Impairment loss]] charged minus the [[Depreciation]] saved during the period
+			- Because the deprecation savings were already income for the company. So, further income should be the difference in impairment loss charged in [[SOPL]] 
+- Asset following [[Revaluation model for accounting IAS 16]] 
+	- [[Impairment loss]] is similar to revaluation loss in the model
+		- [[Impairment loss]] initially expensed in [[SOPL]] 
+		- Reversal of [[Impairment loss]] as in [[SOPL]] to the extent of it was charged initially. 
+		- Excess should be treated as unrealised income and shown under [[Other comprehensive income|OCI]] 

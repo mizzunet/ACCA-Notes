@@ -1,0 +1,4 @@
+- Leaders who motivates employees by giving them benefits to them
+- Sort of 'Give and take'
+- Once the benefits stopped or reduced, it may impact the loyalty of the employees
+- Related: [[Transformational leaders]]

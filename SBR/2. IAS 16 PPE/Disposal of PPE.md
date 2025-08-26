@@ -1,0 +1,7 @@
+- Asset treated in either of the models
+	- 1. [[Cost model for accounting IAS 16]]
+		- The difference between [[Carrying amount|carrying amount]] and sale proceeds shown as profit or loss in [[SOPL]]
+	- 2. [[Revaluation model for accounting IAS 16]]
+		- On disposal in profit, any gain in revaluation surplus is transferred to equity
+			- The gain was unrealised earlier but on disposal it is then a realised income, hence the transfer
+		- The difference between [[Carrying amount|carrying amount]] and sale proceeds shown as profit or loss in [[SOPL]]

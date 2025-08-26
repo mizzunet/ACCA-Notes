@@ -1,0 +1,2 @@
+- Unrecognised liability or overstated asset has to recognised properly on consolidation
+- [[Liability]] will result in W2 as reduction and showing [[Consolidated SOFP]] 

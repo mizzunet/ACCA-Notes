@@ -1,0 +1,7 @@
+- Initially [[Biological asset]] is measured at $FV - cost\ to\ sell$, unlike at cost for any other non-current [[Asset]] 
+- At year end, it needs to be remeasured again at $FV - Cost\ to\ sell$
+	- Any gain or loss is realised and should accounted in [[SOPL]], unlike gain is shown under [[Other comprehensive income|OCI]] in [[~ IAS 16 PPE overview|IAS16]] 
+- If fair value not available
+	- The biological asset can be measured **temporarily** at [[Cost model for accounting IAS 16|Cost model]] if FV is not readily available 
+	- Hence, initially measured at cost and [[Depreciation]] has to be charged
+	- When FV is available, it should be measured at it

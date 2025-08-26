@@ -1,0 +1,2 @@
+- Similar to [[Cost model for accounting IAS 16]], this model is to account [[~ IAS 38 Intangible assets overview|IAS38]]
+- At each year end, [[Amortisation]] is charged and reduced from [[Carrying amount]] of [[Intangible asset]] 

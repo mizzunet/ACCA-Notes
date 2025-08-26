@@ -1,0 +1,2 @@
+- [[Competitive advantage]] should be sustained for a long term
+- [[Marketing mix]] is a technique for sustainable competitive advantage 

@@ -1,0 +1,22 @@
+- Impairment may take place for [[Financial asset of debt instrument]] because debt is risky
+	- But not for [[Financial asset of equity instrument]] because any change in the share price of entity is charged as fair value gain/loss in [[Other comprehensive income|OCI]]/[[SOPL]] 
+- Therefore, [[Impairment test]] has to be carried down for financial asset at each year end to find **[[Expected credit loss]]**
+- The test
+	- Test the credit risk with the loan issuers
+		- Stage 1 (Credit risk is **low**)
+			- Expected credit loss provision is made on **next 12 month loss**
+				- This provision charges to [[SOPL]] 
+				- Present the asset as reduced by the provision 
+			- [[Effective interest]] to be calculated on **gross amount**
+		- Stage 2 (Credit risk is **high**)
+			- Expected credit loss provision is made on **lifetime loss**
+				- This provision charges to [[SOPL]] for any excess of already made provision 
+				- Present the asset as reduced by the provision 
+			- [[Effective interest]] to be calculated on **gross amount**
+		- Stage 3 (Actually **impaired**)
+			- [[Effective interest]] to be calculated on **net amount** (asset reduced by the impaired loss)
+			- Any excess [[Credit loss of financial asset]] on provision is charged in [[SOPL]] 
+- Difference in [[FVOCI]] method
+	- The FV loss is split into expected credit loss and fair value loss
+	- Expected credit loss is charged to [[SOPL]], FV loss is charged on OCI as normally
+- ![[Events of impairing financial asset]]

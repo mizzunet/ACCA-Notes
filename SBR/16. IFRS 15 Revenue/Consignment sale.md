@@ -1,0 +1,2 @@
+- When one entity transfers to a dealer who then sells to customer
+	- If risks and rewards has transferred from the entity, then [[Revenue]] can be recognised, otherwise it is a consignment sale and revenue should not be recognised 

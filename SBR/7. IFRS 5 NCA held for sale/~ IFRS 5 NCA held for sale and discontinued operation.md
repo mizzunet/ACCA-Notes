@@ -1,0 +1,3 @@
+- [[NCA held for sale]]
+- [[Criteria for NCA to be held for sales]] and criteria unmet afterwards
+- [[Discontinued operation]]

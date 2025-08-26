@@ -1,0 +1,13 @@
+- E-marketing is using internet technologies to carry down [[Marketing mix]]
+- These make global reach, less cost, personalised marketing, 24 hours availability etc
+- The difference in traditional and marketing is 6I's
+	- 1. Independence of location:
+		- There is no constraint of location for selling for e-marketing 
+	- 2. Interactivity:
+		- E-marketing consists of two-way communication with customers
+	- 3. Individualisation/personalisation:
+		- Personalised ads
+	- 4. Integration:
+		- Integrated within parts of the organisation
+	- 5. Industry
+		- New industry being created

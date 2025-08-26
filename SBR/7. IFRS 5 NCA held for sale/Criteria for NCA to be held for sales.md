@@ -1,0 +1,16 @@
+- [[NCA held for sale]] must meet these criterion to meet to turn into IFRS 5
+- Criterion
+	- 1. Present condition to sell
+	- 2. Management commitment
+	- 3. Sale in one year
+	- 4. Actively marketed
+	- 5. Reasonable price
+	- 6. Plan cannot be withdrawn
+- When criteria "Sale in one year" breached, the [[Asset]] should be valued
+	- It could be due beyond control of company
+		- Further one more year to put into sale
+	- Due to assumption went wrong
+		- at lower of
+			- [[Carrying amount]] would have been if it was not changed into IFRS 5 or
+			- $FV - Cost\ to\ sell$
+		- Difference should be expensed to [[SOPL]] as [[Impairment loss]]

@@ -1,0 +1,10 @@
+- Computer controls are used to protect and safeguard [[Information system]] and is a control activity in [[Internal control]]
+- They are **two types**
+	- 1. General controls
+		- Protect the system as whole physically
+	- 2. Application controls
+		- Application controls are within the software
+		- It can be at **three levels** 
+			- i. Input control
+			- ii. Processing control
+			- iii. Output control

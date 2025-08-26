@@ -1,0 +1,5 @@
+- These are the events regards as the [[Impairment on financial asset]], i.e. Stage 3
+	- 1. Significant **financial difficulty** for issuer
+	- 2. A **breach** of contract
+	- 3. Probable that borrower will enter **bankruptcy**
+	- 4. Borrower being **granted concessions**

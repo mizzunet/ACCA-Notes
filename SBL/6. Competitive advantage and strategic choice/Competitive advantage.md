@@ -1,0 +1,7 @@
+- Anything additional that we have as advantage that we have over the competitor
+	- That customer choose our products rather than competitor's
+- Competitive advantage is required for growth of organisation
+- There are three generic [[Strategic choice]] to have competitive advantage 
+	- 1. [[Cost leadership]]
+	- 2. [[Differentiation]]
+	- 3. [[Niche strategy]]

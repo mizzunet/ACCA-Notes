@@ -1,0 +1,4 @@
+- External environment is the environment that surrounded by or affects the business
+- Types of external environment 
+	- 1. [[Macro environment]]
+	- 2. [[Micro environment]]

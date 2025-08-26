@@ -1,0 +1,2 @@
+- Each organisation would have their own code of [[Ethics]] 
+- Employees like [[ACCA]] would have to follow corporate code of ethics with [[Professional code of ethics for ACCA]] 

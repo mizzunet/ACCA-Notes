@@ -1,0 +1,5 @@
+- Corporate citizenship refers that the corporate have rights as well as responsibilities toward society
+- There are **three** principles of corporate citizenship 
+	- 1. **Minimise** the **harm** to the society
+	- 2. **Maximise** the **benefits to society**
+	- 3. Remain **fully accountable** to wider **[[Stakeholders]]** 

@@ -1,0 +1,2 @@
+- The document that the board is approved the [[Business project]] analysing the [[Project Initiation Document]] 
+- This approval document is signed by project sponsor and board

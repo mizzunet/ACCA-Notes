@@ -1,0 +1,2 @@
+- Undifferentiated marketing is a company produce products **without segmentation** (no different feature products) to get **as many as customers**
+- It's one of [[Types of marketing]] 

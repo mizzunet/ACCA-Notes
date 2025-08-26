@@ -1,0 +1,6 @@
+- Definition
+		- Business purchase of tangible non-current [[Asset|asset]] for long term for business use
+				- Business use can be
+					- 1. Production
+					- 2. Supply of goods
+					- 3. Administrative purposes 

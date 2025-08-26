@@ -1,0 +1,4 @@
+- Three conditions to be met to treat subsidiary [[Functional currency]] is same as parent's
+	- 1. Subsidiary has low autonomy
+	- 2. Level of transactions with parent 
+	- 3. Subsidiary cash remittance is paid by parent

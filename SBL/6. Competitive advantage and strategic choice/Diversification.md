@@ -1,0 +1,7 @@
+- Diversification is developing **new products** and launching into a **new market**
+- This can **spread risk** over the markets
+- However, it is risky and **need additional resources**
+- Diversification can be related or unrelated diversification based on the product is related or unrelated to the current products 
+	- Related diversification can be 
+		- 1. [[Vertical integration]] 
+		- 2. [[Horizontal integration]]

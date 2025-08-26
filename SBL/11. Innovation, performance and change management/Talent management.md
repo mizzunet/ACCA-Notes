@@ -1,0 +1,1 @@
+- Talent management is **identifying, recruiting and retaining** most talented employees in the company

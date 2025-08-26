@@ -1,0 +1,3 @@
+- Methods of depreciation
+	- 1. [[Straight line method]]
+	- 2. [[Reducing balance method]]

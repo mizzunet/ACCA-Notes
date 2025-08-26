@@ -1,0 +1,3 @@
+- Recognition criteria
+	- 1. Probable **[[Economic benefits]]** inflow
+	- 2. **Cost** can be **measured** reliably

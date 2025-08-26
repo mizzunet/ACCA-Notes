@@ -1,0 +1,1 @@
+- [[Lease]] can be [[Finance lease]] and [[Operating lease]] for lessor based on risk and rewards

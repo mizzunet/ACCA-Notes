@@ -1,0 +1,17 @@
+---
+aliases:
+  - CRM
+---
+- CRM helps building relationship in building relationship one-to-one with customers
+- There are two stages of building relationship 
+	- 1. Customer acquisition:
+		- Acquire or attract new customers
+		- IT can be used for  collecting personal data, sending newsletters etc
+	- 2. Customer retention:
+		- Retain existing customers
+		- IT can used for privacy, reminders/notifications, tracking, summaries etc
+- Features of good CRM IT application
+	- Multiple communication channels (email, SMS etc)
+	- Integrating with transaction systems
+	- Maintain history or data of customers
+	- Privacy

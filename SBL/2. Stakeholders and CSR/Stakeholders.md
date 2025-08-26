@@ -1,0 +1,3 @@
+- Stakeholders are people who are interested or affect or be affected by organisation's decision
+- [[Stakeholder theory]] states to deal all stakeholders 
+- There are two [[Types of stakeholders]]

@@ -1,0 +1,9 @@
+- Financial asset for [[Equity financial instrument]] is accounted based on intention which is **two**
+	- 1. Trading: [[FVSOPL]]
+		- Initially measured at cash paid only
+			- Transaction cost is expensed
+		- At year end, remeasured at fair value. Any gain or loss is recognised in [[SOPL]] 
+	- 2. Non-trading: [[FVOCI]]
+		- Initially measured at net cash paid (cash paid + transaction cost)
+			- Transaction cost is capitalised
+		- At year end, remeasured at fair value. Any gain or loss is recognised in [[Other comprehensive income|OCI]] 

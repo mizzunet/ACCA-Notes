@@ -1,0 +1,5 @@
+- IFRS 8 requires [[Operating segments]] meeting following criteria for separate disclosure
+	- 1. [[Revenue]] is 10% or more of total revenue
+	- 2. Profit or loss is 10% or more of total profit or loss
+	- 3. Assets are 10% or more of total assts
+	- 4. Cumulative of each operating segments' external revenue should be more than 75% of the entity's external revenue 

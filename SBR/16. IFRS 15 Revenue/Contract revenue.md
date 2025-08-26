@@ -1,0 +1,10 @@
+- Contract [[Revenue]]  is for construction works
+- 'Revenue' is recognised to extent of work completed
+- Work completed = Cost to the date / Total cost
+- Excess of amount received/invoiced over revenue is [[Contract liability]]
+- For second year on wards, the revenue found out using progress has to be reduced the revenue already recorded in previous years
+	- Same for cost to be shown in current year (Cost to the date - Already accounted costs)
+- Loss making contract
+	- Total loss should be shown as 'Gross loss' immediately
+		- Therefore, cost is balancing figure after finding out revenue and gross loss
+	- A [[Provision]] should made for excess of gross loss over actual loss

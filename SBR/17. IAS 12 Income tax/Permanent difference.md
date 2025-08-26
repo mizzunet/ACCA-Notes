@@ -1,0 +1,2 @@
+- Difference in [[Taxable profit]] and [[Accounting profit]] that will never set off, hence permeant difference 
+- [[Ex.]] disallowed expenses

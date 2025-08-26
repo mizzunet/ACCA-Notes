@@ -1,0 +1,4 @@
+- Lease is a contract between two entities where one entity that will provide **[[Right of use]]**  [[Asset]] for a **period of time**, while other pay **contribution**
+- Lease is long term unlike rent which short term and for [[Short-life and low value assets]]
+- [[Lessor]] is provider of asset
+- [[Lessee]] is one who use the asset and pay contribution

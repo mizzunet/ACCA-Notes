@@ -1,0 +1,3 @@
+- Inventory is valued at lower of cost and [[Net realisable value]]
+- Cost includes the cost of materials and cost of conversion
+- Inventory can also be valued at [[FIFO]] and [[AVCO]]

@@ -1,0 +1,17 @@
+- [[Stakeholders]]
+	- [[Stakeholder theory]] to consider all stakeholders 
+	- [[Mendelow's matrix of stakeholders]]
+	- [[Stakeholder claims]]
+- [[Agency theory]]
+	- [[Agency cost]] on [[Agency conflict]]
+	- [[Fiduciary duty]] of agent to principal
+	- [[Accountability]] to principal
+- [[Corporate social responsibility]]
+	- [[Advantages of CSR]] and [[Disadvantages of CSR]]
+	- [[CSR strategy]]
+	- [[Strategic CSR]]
+	- [[CSR models]]
+		- 1. [[Carol's CSR pyramid]]
+		- 2. [[CSR intersecting circles]]
+		- 3. [[CSR concentric circles]]
+	- [[Corporate citizenship]]

@@ -1,0 +1,1 @@
+- Debt is [[Financial instrument]] that give one entity [[Financial asset of debt instrument]] and another [[Financial liability]]

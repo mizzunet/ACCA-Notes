@@ -1,0 +1,12 @@
+- It is the management of [[Supply chain]]
+- Supply chain can be managed in **two ways**
+	- 1. Push model
+		- Production is based on forecasted sales plan
+		- Lead to over stocking or shortage
+		- It less reliant on IT
+	- 2. Pull model
+		- [[JIT]] production
+		- Raw material are bought and produced only when order received
+		- Reduced raw material wastage
+		- Long waiting time for customers
+		- High reliant on IT on taking orders, ordering material etc

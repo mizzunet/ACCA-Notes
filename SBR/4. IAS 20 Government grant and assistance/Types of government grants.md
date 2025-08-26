@@ -1,0 +1,3 @@
+- There are **two** types of [[Government grant]]s
+	- 1. [[Capital grant]]
+	- 2. [[Revenue grant ]]

@@ -1,0 +1,7 @@
+- [[Current tax]]
+- [[Temporary difference]]
+- [[Permanent difference]]
+- [[Deferred tax]]
+- [[Revaluation surplus as temporary difference]]
+- [[Share based payment as temporary difference]]
+- [[Unused tax losses]]

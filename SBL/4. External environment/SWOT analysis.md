@@ -1,0 +1,10 @@
+- Elements
+	- S -> **Strength**
+		- Areas where very strong
+	- W -> **Weakness**
+		- Areas where falling behind
+	- O -> **Opportunity**
+		- Possibilities to grow up or expand
+	- T -> **Threats**
+- S and W are **internal** factors: Factors **within** organisation/individual and **has control**
+- O and T are **external** factors: Factors **outside** organisation

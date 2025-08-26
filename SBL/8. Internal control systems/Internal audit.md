@@ -1,0 +1,4 @@
+- Internal audit is independent function to **review** with aim of ensuring efficiency of
+	- governance process
+	- risk management
+	- [[Internal control]] system

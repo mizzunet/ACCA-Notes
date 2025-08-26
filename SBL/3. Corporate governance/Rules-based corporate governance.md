@@ -1,0 +1,1 @@
+-          Rules Based: The company or countries those follow this type, they should compulsorily follow corporate governance (like rules)

@@ -1,0 +1,5 @@
+- [[Impairment loss]] in [[Cash generating unit|CGU]] has to be allocated to the [[assets]] within in order of
+	- 1. Goodwill
+	- 2. Other assets based on their [[Carrying amount]] 
+- Current asset cannot be impaired as they are always at their [[Net realisable value]]
+- Assets with higher market value have to ignored. As impaired cannot be occurred for it since it has more market value

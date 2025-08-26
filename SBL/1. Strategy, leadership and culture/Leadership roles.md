@@ -1,0 +1,6 @@
+- 1. Top managers
+	- Communicate visions of [[Strategy|strategy]] to internal and external [[stakeholders]]
+- 2. Middle managers 
+	- Plan [[Strategy|strategies]] set by top managers
+- 3. Lower managers 
+	- Make the operational employees work according to plan advised by middle managers

@@ -1,0 +1,5 @@
+- Credit loss when actually a [[Financial asset of debt instrument]] impairs (Stage 3).
+- There these [[Events of impairing financial asset]] at which the financial asset impairs
+- Credit loss is calculated as
+	- Gross amount - Future cash in flows discounted at [[Effective interest]] (not market rate or coupon rate)
+- Credit loss is charged to [[SOPL]] on excess provision of [[Expected credit loss]] 

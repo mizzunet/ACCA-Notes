@@ -1,0 +1,12 @@
+- There are four employee benefits
+	- 1. Short term employee benefits 
+		- Settle within 12 months
+		- [[Ex.]] salaries, bonuses, commission
+	- 2. Long term employee benefits 
+		- Settle after one year
+		- [[Ex.]] long term bonuses
+	- 3. Termination employee benefits 
+		- Employee removed or resigned
+	- 4. [[Post employment benefits]]
+		- On retirement
+		- [[Ex.]] pensions

@@ -1,0 +1,11 @@
+- Entity buys goods or services and settled by issue of shares or cash on the basis of share price
+- Share based payment can be [[Equity settled share based payment]] and [[Cash settled share based payment]]
+- Share issue accounting treatment
+	- On share issue both 'Share capital' and 'Share premium' may effected
+	- **On planning of issuing** of shares in future **also has to be recorded** in '**Reserves**'
+	- **On lapsing shares** the 'Reserve' has to debited and **credited to 'Retained earnings'**
+- Terms
+	- **Grant date**
+		- The date at which entity planned to issue shares in future
+	- **Vesting date**
+		- The date at which entity issues shares that was planned on grant date

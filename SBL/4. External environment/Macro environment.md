@@ -1,0 +1,3 @@
+- Macro environment pertains to **country**
+- The model to be used is [[PESTEL]]
+- The [[External environment]] can also be [[Micro environment]] 

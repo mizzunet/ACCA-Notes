@@ -1,0 +1,1 @@
+- Horizontal integration is another [[Diversification]] by merging or **acquiring rivals**

@@ -1,0 +1,1 @@
+- Provision are obligations from past event that are of uncertain time or amount

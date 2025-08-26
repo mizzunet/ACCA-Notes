@@ -1,0 +1,9 @@
+- An operating lease is a [[Lease]] which is not [[Finance lease]] 
+- Accounting treatment
+	- [[Asset]] 
+		- Since, the asset's risk and rewards are not transferred, the asset still can be our own asset
+		- [[Depreciation]] has to be charged
+	- Lease [[Income|income]] 
+		- The total income split into the lease term in straight line method
+	- Deferred income
+		- Any extra receipt in excess of the split of income to amount received shown as deferred income

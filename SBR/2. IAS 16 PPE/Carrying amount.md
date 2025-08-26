@@ -1,0 +1,1 @@
+CA = Cost - Accumulated [[depreciation]]

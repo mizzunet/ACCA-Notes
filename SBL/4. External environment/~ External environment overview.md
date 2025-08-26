@@ -1,0 +1,12 @@
+- [[External environment]]
+	- External environment can be [[Macro environment]] and [[Micro environment]]
+	- [[PESTEL]] and [[Porter's 5 forces model]] can be used to analyse the environment 
+- [[Porter's diamond model]] for analysing competitive of a nation to develop a business
+- [[Porter's value chain]] to create value in product or service
+- [[Supply chain management]] and two types of [[Supply chain]] 
+- [[Vertical integration]] for diversifying the activities within organisation
+- [[Value networks]]
+- [[SWOT analysis]] and [[TOWS analysis]] for identifying strength and weakness
+- [[Strategic position analysis]]
+- [[Industry life cycle]]
+- [[Scenario planning]] for predict and plan future external environment 

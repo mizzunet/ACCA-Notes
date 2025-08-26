@@ -1,0 +1,7 @@
+- [[Government grant|Grant]] on biological [[Asset]] can be treated in two situations when the [[Biological asset]] is measured at fair value and when it is measured at cost (as FV was not available)
+- FV measurement
+	- Grant treated under [[~ IAS 41 Agriculture|IAS41]] 
+	- Grant **without condition** accounted in [[SOPL]]  as [[Income|income]] when it is **receivable**
+	- Grant **with condition** accounted in [[SOPL]] as income when **condition is met**
+- Cost measurement 
+	- Grant treated under [[~ IAS 20 Government grant and assistance overview|IAS20]] as ![[Capital grant]] 

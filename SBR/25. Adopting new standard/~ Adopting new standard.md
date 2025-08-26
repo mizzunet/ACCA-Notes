@@ -1,0 +1,26 @@
+- Changes needed on change in following standards 
+	- Modificiaiton in software that has been using
+	- Bonus schemes may be redesigned
+	- Renegotiate with bank for loan covenant
+	- Change in [[EPS]] 
+	- Training of staff for new change 
+- There are **five things** to addressed before **first adoption** of IFRS
+	- 1. Date of transition
+		- Date of transition is date first of the year
+		- A restated [[SOFP]] based on IFRS should be prepared at date of transition for merely getting opening balance
+	- 2. Adopt IFRS standard
+		- Recognise [[Asset|Assets]] and [[Liability|liabilities]] as per IFRS standards
+		- Derecognise [[Asset|Assets]] and [[Liability|liabilities]] as per IFRS standards
+		- Measure [[Asset|Assets]] and [[Liability|liabilities]] as per IFRS standards
+		- Reclassify [[Asset|Assets]] and [[Liability|liabilities]] as per IFRS standards
+	- 3. Gain or loss to retained earnings
+		- Any gain or loss on adopting IFRS should be recognised directly in retained earnings and not in [[SOPL]] 
+	- 4. Exemptions
+		- No need for restate 
+			- previous business combination
+			- previous capitalised [[Borrowing cost]] 
+			- previous transaction gain or loss
+	- 5. Explanation and disclosure
+		- Disclose how IFRS [[SOPL]] [[SOFP]] and [[Cashflow statement]] 
+		- Disclose any errors identified of previous years
+		- Revalue [[~ IAS 16 PPE overview|PPE]], [[Intangible asset]] and [[~ IAS 40 investment property overview|Investment property]]  in [[Fair value]] which is 'deemed cost' and should be disclosed

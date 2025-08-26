@@ -1,0 +1,13 @@
+- There are **five** elements to [[Internal control|Internal controls]] to make it efficient
+- Five elements
+	- 1. **Control environment**
+		- Overall '**tone at the top**' (board)
+	- 2. **Risk assessment**
+		- Prioritise risks based on **impact and probability** to establish internal controls
+	- 3. **Control activities**
+		- Implement those internal control activities to those prioritised risky areas
+		- [[Ex.]] are ACCA MAPS
+	- 4. **Information and communication**
+		- Gather relevant information and communicate to correct people
+	- 5. **Monitoring**
+		- Review the implemented internal control frequently by management

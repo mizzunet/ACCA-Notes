@@ -1,0 +1,20 @@
+- Hofstede identifies traits of employees and the [[Culture|culture]] of organisation depend on employees 
+- There are six traits 
+	- 1. Individualism (vs. collectivism)
+		- Some employees like to work and get benefits individually while some like work with a team or group
+	- 2. Uncertainty avoidance
+		- High avoidance: employees who do want to take risks
+			- They like to follow leaders
+		- Low avoidance: employees who like taking risks and dislike ordering them
+	- 3. Power distance
+		- The **involvement and communication** of top management to employees
+	- 4. Masculinity (vs. femineity)
+		- Masculine employees who are
+			- aggressive
+			- would any work for benefits
+			- egoistic
+		- Feminine employees prefers
+			- work environment
+	- 5. Long term orientation (vs. short term orientation)
+	- 6. Indulgence (vs. restraint)
+- Related writers [[Handy]], [[Schein]] 

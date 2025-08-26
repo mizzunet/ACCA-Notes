@@ -1,0 +1,3 @@
+- 1. **Unfreeze**: Convince staff for the upcoming change
+- 2. **Change**: Implement new process change
+- 3. **Refreeze**: Reinforce the change as normal by techniques like rewards, appreciation etc

@@ -1,0 +1,6 @@
+- It is type of [[Share based payment]] that entity buys goods or services and settled by issue of shares
+- At grant date, the 'Reserve' is made on  'Employee expense'
+	- The amount per share is the fair value at grant date
+		- There's no more importance for fair value at later dates for equity based share price
+	- The amount has to spread into the years (in straight line method)
+	- At each coming years, the reserve has to be adjusted for the years spread of the amount ([[Ex.]]  1/3,2/3,3/3)

@@ -1,0 +1,14 @@
+- [[Stakeholders]] can be **two** types on being **insider or outsider**
+	- 1. **Primary** stakeholders 
+		- A. **Internal** stakeholders 
+			- Stakeholders **inside** the organisation
+			- [[Ex.]] employees
+		- B. **Connected** stakeholders
+			- Stakeholders **outside** the organisation but having a contractual relationship
+			- [[Ex.]] suppliers
+	- 2. **Secondary** stakeholders 
+		- Stakeholders **outside** the organisation
+		- [[Ex.]] bank
+- Stakeholders can be classified into **two** based on the **level of affection** with organisation 
+	- **Narrow**: Most affected by the actions of organisation 
+	- **Wide**: Most affected by the actions of organisation 

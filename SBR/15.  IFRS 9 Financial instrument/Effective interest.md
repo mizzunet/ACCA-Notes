@@ -1,0 +1,5 @@
+- Effective interest on [[Financial liability]] is used to accumulate all cost of debt 
+- Cost of debt includes
+	- Interest
+	- Premium
+	- Issue cost

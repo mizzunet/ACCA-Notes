@@ -1,0 +1,10 @@
+- When **[[Strategy|Strategies]]** of an organisation being **outdated** or **slow to respond** according to changes in the in the **external environment**.
+- Four phases of strategic drift
+	- Phase 1. Incremental change
+		- Small changes occurred in the market
+	- Phase 2. Strategic drift 
+		- Such changes became new standard
+	- Phase 3. Flux
+		- The outdated getting losing market share
+	- Phase 4. Transformational change/demise
+		- The company wound up

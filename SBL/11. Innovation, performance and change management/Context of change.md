@@ -1,0 +1,17 @@
+- There are certain things should be analysed before bringing it
+	- 1. Scope
+		- Size of change
+		- Realignment: Small change
+		- Transformation: Big change
+	- 2. Time
+		- Is the change quick or gradual?
+		- Big bang: Quick
+		- Incremental: Gradual
+	- 3. Reason
+		- The reason or justification for the change should be clear
+	- 4. Resources
+		- Required resources exists for change 
+	- 5. Capability
+		- Past experience on various changes
+	- 6. Resistance 
+		- 

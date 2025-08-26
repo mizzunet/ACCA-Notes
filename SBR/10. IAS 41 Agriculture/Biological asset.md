@@ -1,0 +1,2 @@
+- Biological [[Asset]] is Living animal or plant that business purchased for long-term, has control by entity and will generate [[Economic benefits|economic benefits]]
+- [[Measurement of biological asset]]

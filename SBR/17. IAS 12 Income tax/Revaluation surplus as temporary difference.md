@@ -1,0 +1,6 @@
+- [[Revaluation model for accounting IAS 16]] could arise [[Revaluation surplus]] which would not be shown in tax base leading to a [[Temporary difference]] 
+- [[Deferred tax]] [[Liability]] has to be made
+	- But out of the difference some is due to [[Depreciation]] and some revaluation surplus 
+	- Revaluation surplus is unrealised gain, hence the deferred tax liability due to that also is unrealised and should be charged to [[Other comprehensive income|OCI]], which then reduces 'Revaluation surplus' account
+	- Rest of the deferred tax is charged to [[SOPL]] as normally
+	- But the total liability in [[SOFP]] should have both part-

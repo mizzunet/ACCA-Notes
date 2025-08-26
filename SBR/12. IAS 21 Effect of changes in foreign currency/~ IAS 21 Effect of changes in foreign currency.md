@@ -1,0 +1,5 @@
+- [[Functional currency]]
+	- [[Factors that decide functional currency]]
+	- [[Situation when subsidiary's functional currency is parents]]
+- [[Presentational currency]]
+- Translation gain or loss raises when exchange rate changes at the time of recording transaction and time when cash receives

@@ -1,0 +1,6 @@
+- Steps to consolidate [[SOPL]] of parent and subsidiary 
+	- Add together all items of both parent and subsidiary
+	- Exclude intra group items like 
+	- Sum up to find final profit
+	- Deduct the [[NCI]]'s share of profit on subsidiary  from the final profit
+	- Rest is parent's

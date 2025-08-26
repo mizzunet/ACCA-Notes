@@ -1,0 +1,25 @@
+- 1. Income tax
+	- For taxable child benefit,
+		-  'adjusted net income'(gross contribution adjusted) is taken, not net income
+	- NS&I is normal investment account
+	- For automatic non-resident 'less than 46 days', individual should not be resident for last 3 years
+	- Taxable income is not tax liability
+	- Tax liability is not tax payable
+		- PAYE need not be reduced for tax liability
+	- PA
+		- #x5 Forgot to reduce PA
+		- For marriage allowance transfer, both of partners should be basic rate tax payers
+		- The tax free savings income from first 5000 is after adjusted PA from NSI if there was PA
+- 2. Employment income
+	- The maximum capital contribution that can be reduced from list price is limited to 50000
+	- Car benefit should be time apportioned
+	- Car benefit is completely taxable irrespective that employee uses for employment or private use
+- 3. Property income
+	- Premium
+		- The 2%x(n-1) is the allowance deduction, not the taxable income itself #x2
+- 4. Trading income
+	- AMAP
+		- Taking the total miles for calculation than the business related miles
+	- Fines to employees are allowable deduction unlike fine for the individuals or company which is non-deductible
+	- >80g/km car
+		- The 15% of expenses is disallowable part of the expense, not the only allowable part

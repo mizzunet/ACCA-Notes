@@ -1,0 +1,14 @@
+- Methods
+	- 1. Education and communication
+		- The resistance maybe due to lack of knowledge of the change
+		- So, it would be better **communicate the benefits**
+	- 2. Participation and involvement
+		- The employees would be less resistant if they were part of making decision in such change
+	- 3. Facilitation and support
+		- Provide **assurance that training/guidance** will be given to employees
+	- 4. Negotiation and agreement
+		- **Compromise** the issue
+	- 5. Manipulation and cooperation
+	- 6. Coercion
+		- Threaten
+- First **four** is called **positive** methods and later **two** are called negative methods and are not recommended

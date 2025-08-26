@@ -1,0 +1,10 @@
+- Fraud is **intentional** act of deception
+- Fraud must need **three** prerequisites of fraud
+	- 1. Dishonesty
+		- 
+	- 2. Motivation
+		- Motivation to obtain an illegal advantage
+	- 3. Opportunity
+		- Having situation that the fraud can be done
+- [[Measures to reduce chances of fraud]]
+- [[Detection of fraud]]

@@ -1,0 +1,4 @@
+- This one of the model to account [[~ IAS 40 investment property overview|Investment properties]]
+- This is similar to [[Cost model for accounting IAS 16]] 
+- ![[Cost model for accounting IAS 16]]
+- Related model: [[Fair value model for accounting IAS 40]] 

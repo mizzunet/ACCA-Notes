@@ -1,0 +1,3 @@
+- One of the reason for difference between [[Taxable profit]]  and [[Accounting profit]] is temporary difference.
+	- Temporary difference occurs 
+- Temporary difference arises [[Deferred tax]] 

@@ -1,0 +1,8 @@
+- Supply chain is the **entire process** in between from **purchasing raw material** to **reaching** the finished goods **to the customers**
+- There are two supply chain **based on flow**
+	- 1. **Upstream**: Flow of materials from **suppliers -> organisation** (purchasing, inbound logistics, operations)
+		- [[~ Applications of IT]] include
+			- E-sourcing
+			- E-purchasing
+			- E-payment
+	- 2. **Downstream**: Flow of materials from **organisation -> customers** (outbound logistics, marketing, after sales service)

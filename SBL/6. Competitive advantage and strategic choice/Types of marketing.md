@@ -1,0 +1,4 @@
+- Company can product market in **three** ways
+	- 1. [[Undifferentiated marketing]]
+	- 1. [[Differentiated marketing]]
+	- 1. [[Concentrated marketing]]

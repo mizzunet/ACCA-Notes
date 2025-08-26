@@ -1,0 +1,2 @@
+- Differentiated marketing is by introducing the product with **difference in features** for **each segment**
+- It is one of the [[Types of marketing]] 

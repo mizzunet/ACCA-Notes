@@ -1,0 +1,25 @@
+- [[Types of employee benefits]]
+- [[Post employment benefits]]
+	- [[Defined contribution plan]]
+	- [[Defined benefit plan]] 
+- Terms
+	- Discount rate
+		- The net obligation has to discounted at year end
+		- Increases net obligation 
+		- Expensed to [[SOPL]] as finance cost
+	- Current and past service
+		- Additional obligation due to new employees and increased promise by entity
+		- Increases net obligation 
+		- Expensed to [[SOPL]] 
+	- Benefits paid
+		- The payment of obligation as some have retired
+		- Reduces net obligation 
+	- Contribution into plan
+		- Investment to asset
+		- Reduces net obligation 
+	- Remeasurement loss or gain
+		- It may raise loss or gain when comparing net obligation and 
+		- These to be shown under [[Other comprehensive income|OCI]] 
+	- Asset ceiling
+		- Amount as normal
+		- PV of any [[Economic benefits]] available as refund

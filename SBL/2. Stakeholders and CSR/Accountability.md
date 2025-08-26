@@ -1,0 +1,4 @@
+- The agents are answerable to principal for the actions taken by agents
+- Directors can be held accountable by
+	- 1. [[Corporation governance]]
+	- 2. Linking director's remuneration with performance

@@ -1,0 +1,2 @@
+- Government assistance is **non-monetary** support the government
+	- Government assistance is **not presented** in FS

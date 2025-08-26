@@ -1,0 +1,4 @@
+- Segment which
+	- Generate revenue and incur [[Expense|expenses]] 
+	- Chief operating decision maker (CODM) reviews such segments
+	- Discrete financial information is available

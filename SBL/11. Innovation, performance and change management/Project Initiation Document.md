@@ -1,0 +1,15 @@
+---
+aliases:
+  - PID
+---
+- PID include basic information of the proposed [[Business project]] to present to board for approval. It is presented by project sponsor
+- This document includes
+	- Current situation or problem
+	- Project scope and objective
+	- Cost and benefit analysis
+	- Project duration
+	- Risks
+	- Constraints
+	- Feasibilties
+	- Project monitoring
+	- Project stakeholders ![[Project stakeholders]]

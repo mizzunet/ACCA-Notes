@@ -1,0 +1,9 @@
+- 5 elements of accounting
+	- [[Asset]] 
+	- [[Liability]] 
+	- [[Expense]]
+	- [[Income]]
+	- [[Capital]]
+- Recording/Journaling
+	- DEAD CLIC
+- 

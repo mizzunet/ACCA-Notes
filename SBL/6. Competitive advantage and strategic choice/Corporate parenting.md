@@ -1,0 +1,6 @@
+- Corporate parenting is managing subsidiaries and business units like decision of continuing
+- Factors when comparing subsidiaries 
+	- Industry growth status
+	- Market share trend
+	- Net profit margin
+	- [[BCG matrix]] assessment

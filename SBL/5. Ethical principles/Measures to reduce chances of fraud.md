@@ -1,0 +1,7 @@
+- These measures to take to reduce chances of [[Fraud]] 
+	- Commitment by **top management**
+	- Create a right **[[Culture]]** 
+	- Implement **policies and procedures**
+	- **Risk** assessment
+	- Strong **[[Internal control]]**
+	- [[Segregation of duties]]

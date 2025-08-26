@@ -1,0 +1,6 @@
+- [[Impairment test]] is mandatory when there is these indication in [[Asset|Assets]] 
+	- Damage
+	- Change in technology
+	- Demand in market
+	- Not expected performance
+	- Change in market interest 

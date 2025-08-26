@@ -1,0 +1,1 @@
+- Business **purchase** non-current asset **for capital appreciation** or rental purpose

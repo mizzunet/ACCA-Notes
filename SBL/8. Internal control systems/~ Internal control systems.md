@@ -1,0 +1,5 @@
+- [[Internal control]]
+	- [[Advantages of internal controls]]
+	- [[Components of internal controls]]
+	- [[Why internal control fails sometimes]]
+- [[Internal audit]]

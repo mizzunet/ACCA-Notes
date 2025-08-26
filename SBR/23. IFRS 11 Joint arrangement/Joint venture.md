@@ -1,0 +1,3 @@
+- [[Joint arrangement]] where entities form a separate entity, holding certain % in the venture entity. Still, decision are taken unanimously
+- Accounting treatment
+	- Equity method like [[Associate]] 

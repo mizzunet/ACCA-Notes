@@ -1,0 +1,4 @@
+- This one of the model to account [[~ IAS 16 PPE overview|PPE]]
+- Initially measured at cost
+- At each period end, [[Depreciation|depreciation]] is reduced from cost to get [[Carrying amount|carrying amount]]
+- Related model: [[Revaluation model for accounting IAS 16]]

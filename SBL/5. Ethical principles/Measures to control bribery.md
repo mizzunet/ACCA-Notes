@@ -1,0 +1,2 @@
+- Like the [[Measures to reduce chances of fraud]] 
+- ![[Measures to reduce chances of fraud]]

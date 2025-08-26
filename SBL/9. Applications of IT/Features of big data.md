@@ -1,0 +1,12 @@
+- There 4V features of [[Big data]] 
+	- 1. Volume
+		- Big data is huge in volume
+	- 2. Veracity
+		- Big data should be accurate for accurate processing
+	- 3. Velocity
+		- Big data should be quickly obtained and processed to be useful
+	- 4. Verity
+		- Big data includes all kinds of data like structured and unstructured including
+			- Browsing activities
+			- Habits and interests
+			- Location etc

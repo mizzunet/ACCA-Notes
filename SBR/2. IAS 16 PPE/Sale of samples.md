@@ -1,0 +1,2 @@
+- The sales proceeds from sale of samples of a [[PPE]] should be treated in [[SOPL]] as normal sale
+- It was previously reduced from [[Carrying amount|carrying amount]]

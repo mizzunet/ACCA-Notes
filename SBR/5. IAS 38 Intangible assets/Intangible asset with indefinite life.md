@@ -1,0 +1,4 @@
+- [[Intangible asset]] can be without useful lives, i.e. they can have indefinite life
+- Such asset **does not require [[Amortisation]]**
+- Though, at each year end, such asset **must** be carried down for **[[Impairment test]]** if it's accounting [[Cost model for accounting IAS 38]] 
+	- It is not required for [[Revaluation model for accounting IAS 38]], as at year end, the asset is already revalued for gain or loss

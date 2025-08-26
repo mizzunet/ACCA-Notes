@@ -1,0 +1,3 @@
+- Vertical integration is **[[Diversification]]** of the organisation's activities between **customers and suppliers**
+- **Backward** integration: moving activities into **suppliers-oriented** ([[Ex.]] manufacturing)
+- **Forward** integration: moving activities into **customers-oriented** ([[Ex.]] Retails sales)

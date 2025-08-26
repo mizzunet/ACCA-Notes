@@ -1,0 +1,7 @@
+- Measurement
+	- Initial measurement is initial cost
+	- Costs are which are
+		- 1. Bring the asset into **working condition**
+		- 2. **Onetime** payment
+		- 3. [[Economic benefits]] inflow
+	- [[Sale of samples]] is treated separately

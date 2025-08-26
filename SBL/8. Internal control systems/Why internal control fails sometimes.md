@@ -1,0 +1,4 @@
+- [[Internal control]] can be failed at sometimes when
+	- Controls are weak
+	- Misuse or override of authority
+	- Human error or negligence

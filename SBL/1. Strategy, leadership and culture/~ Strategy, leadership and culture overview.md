@@ -1,0 +1,24 @@
+- [[Strategy]]
+	- [[Strategic drift]]
+	- [[Levels of strategic planning]]
+	- [[Rational model for strategic management]]
+- [[Leadership]] 
+	- Theories on leadership
+		- 1. [[Trait theory]]
+		- 2. [[Behavioural theory]]
+		- 3. [[Contingency theory]]
+	- Types of leaders
+		- 1. [[Transactional leaders]]
+		- 2. [[Transformational leaders]]
+	- [[Entrepreneurship]]
+	- [[Intrapreneurship]]
+	- Leadership style to manage strategic change
+		- [[6 methods to deal with resistance to change in culture]]
+	- [[Leadership roles]]
+- [[Culture]]
+	- Writers on culture
+		- 1. [[Schein]]
+		- 2. [[Handy]]
+		- 3. [[Hofstede]]
+	- [[Cultural web]] for analysing culture in organisation
+	- [[Steps to change culture]]

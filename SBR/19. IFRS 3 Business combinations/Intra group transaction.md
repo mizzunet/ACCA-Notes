@@ -1,0 +1,2 @@
+- Any intra group transactions between parent and subsidiary should be eliminated on consolidation
+- [[Unrealised profit]]

@@ -1,0 +1,5 @@
+- Two or more [[Operating segments]] can be aggregated for checking the [[Criteria for operating segment for separate disclosure]] for separate disclosure when they have similar
+	- 1. products or services
+	- 2. production process
+	- 3. classes of customers
+	- 4. distribution methods

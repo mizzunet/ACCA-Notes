@@ -1,0 +1,9 @@
+- Cost leadership is a [[Strategic choice]] to have a [[Competitive advantage]] that to attract customers who is **price sensitive**
+- An organisation can be a cost leader either by
+	- 1. Reduce **cost and price**
+	- 2. Reduce **cost and increase profit margin**
+- Cost can be reduced by
+	- [[Economies of scale]]
+	- Latest technology
+	- [[Value engineering]] - reducing features
+	- Cheapest suppliers

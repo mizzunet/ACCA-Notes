@@ -1,0 +1,8 @@
+- There are **three** **primary** factors that decide [[Functional currency]] 
+	- 1. Currency in which entity **influence it's selling price**
+	- 2. Currency of country whose **competitor force**
+	- 3. Currency in which **major [[Expense|expenses]]** paid
+- **Secondary factors** if primary factors are inconclusive to decide functional currency 
+	- 1. Currency in which entity receives from operating activity 
+	- 2. Currency in which entity financing activities 
+- Then there are [[Situation when subsidiary's functional currency is parents]] 

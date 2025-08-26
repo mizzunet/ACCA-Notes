@@ -1,0 +1,5 @@
+- It is another [[Strategic choice]] for [[Competitive advantage]] by making our **product unique**
+- This can achieved
+	- Uniqueness
+	- Brand building
+- The problem here is that competitor could copy

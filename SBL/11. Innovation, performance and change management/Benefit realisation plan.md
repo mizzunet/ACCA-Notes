@@ -1,0 +1,2 @@
+- The expected benefits from the [[Business project]] 
+- This is made at project initiation stage of [[Project lifecycle]] to compare with actual result after the project is finished

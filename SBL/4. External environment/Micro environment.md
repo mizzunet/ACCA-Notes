@@ -1,0 +1,3 @@
+- Pertains to **industry** in which the we operate
+- This environment can be analysed by [[Porter's 5 forces model]]
+- [[External environment]] can also be [[Macro environment]] 

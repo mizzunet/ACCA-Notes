@@ -1,0 +1,2 @@
+- Individuals who **identify and exploit opportunities** for new products in the market
+- Related: [[Entrepreneurship]] 

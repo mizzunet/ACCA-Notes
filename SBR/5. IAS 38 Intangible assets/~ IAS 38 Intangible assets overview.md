@@ -1,0 +1,13 @@
+---
+aliases:
+  - IAS38
+---
+- [[Intangible asset]]
+	- [[Intangible asset with indefinite life]]
+	- [[Internally generated intangible asset]]
+- Accounting 
+	- [[Cost model for accounting IAS 38]]
+	- [[Revaluation model for accounting IAS 38]]
+- Research and development
+	- [[Research and development cost]]
+	- [[Criteria for capitalising R&D costs]]

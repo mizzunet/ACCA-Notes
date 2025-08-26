@@ -1,0 +1,4 @@
+- There are **three approaches** to determine [[Fair value]] 
+	- 1. Market approach (based on recent sales)
+	- 2. Cost approach (based on replacement cost)
+	- 3. Income approach 

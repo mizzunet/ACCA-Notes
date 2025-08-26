@@ -1,0 +1,4 @@
+- There are three levels for [[Strategic]] planning
+	- 1. [[Corporate strategy]] for organisation
+	- 2. [[Business strategy]] for each business unit in organisation 
+	- 3. [[Functional strategy]] for each department

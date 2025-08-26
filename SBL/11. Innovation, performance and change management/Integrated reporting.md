@@ -1,0 +1,24 @@
+- Disadvantages of normal FS are
+	- Historical
+- Integrated reporting includes both financial and non-financial information about a company
+- Advantages
+	- IR makes the feeling of **transparency** of the company, though IR is voluntary
+	- Gives confident to shareholders
+	- Attract investors
+	- IR is focused on past, present and future
+- Disadvantages 
+	- There is no clear format for IR, hence cannot compare
+	- Too much of information
+- There are **six capitals** in IR
+	- 1. **Financial capital**
+		- The finance information about the company like FS, gearing, ratios etc
+	- 2. **Manufactured capital**
+		- **Tangible assets** of a company like plant and machinery etc
+	- 3. **Intellectual capital**
+		- R&D, patents and skill employees
+	- 4. **Human capital**
+		- Normal workforce of the company
+	- 5. **Social capital**
+		- The [[CSR]] activities of a company
+	- 6. **Natural capital**
+		- Effect of organisation activates on nature like carbon footprint, water, oil usage etc

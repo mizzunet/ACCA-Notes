@@ -1,0 +1,1 @@
+- Short-life and low value [[Asset|Assets]] can be treated as normal rent than [[Lease]] which requires right of use, lease lability etc

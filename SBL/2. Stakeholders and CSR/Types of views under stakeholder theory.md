@@ -1,0 +1,6 @@
+- There are **two** motivations for organisation to deal with [[Stakeholders]] concern under [[Stakeholder theory]] 
+	- 1. Instrumental view
+		- The concern by organisation believing that such concern would **impact profit** of organisation 
+		- **No moral** obligations
+	- 2.Normative view
+		- True concern to stakeholders as considering moral duty

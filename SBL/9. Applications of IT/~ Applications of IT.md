@@ -1,0 +1,18 @@
+- [[E-business vs E-commerce]]
+- [[E-marketing vs marketing]]
+- [[Big data]]
+	- [[Features of big data]]
+	- [[Threats of big data]] 
+- IT on [[Supply chain management]]
+	- IT is less reliant on push model for while high on pull model
+	- Upstream flow of [[Supply chain]] becomes E-procurement, includes
+		- E-sourcing
+		- E-purchasing
+		- E-payment
+	- Downstream flow becomes through E-business
+- [[Customer relationship management]] can be made efficient with IT
+	- Customer acquisition can include collecting personal data, sending newsletters etc
+	- Customer retention can include follow up, reminders/notifications, tracking, summaries etc
+- [[Cloud computing]]
+- [[Information system]]
+- [[Cyber crime]] and [[Cyber security]]

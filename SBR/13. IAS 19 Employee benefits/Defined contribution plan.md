@@ -1,0 +1,2 @@
+- When employer pay **fixed** contribution, therefore no further obligation outside the fixed amount
+- Entity should charge the fixed contribution at each year end into [[SOPL]]. This may raise accruals or prepayments

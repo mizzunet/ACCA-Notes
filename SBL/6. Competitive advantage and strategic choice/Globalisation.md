@@ -1,0 +1,10 @@
+- Globalisation is **[[Diversification]]** but **internationally**
+- Globalisation can be
+	- 1. Exporting
+	- 2. Overseas branches
+	- 3. Overseas production
+	- 4. Multi-national companies
+- There are **problems** with globalisation
+	- Management issues (lack of experience)
+	- Legal issues
+	- Cultural issues

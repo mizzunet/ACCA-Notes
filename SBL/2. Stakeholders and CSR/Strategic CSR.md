@@ -1,0 +1,2 @@
+- [[Strategic]] [[CSR]] is incorporating [[CSR]] concerns in [[strategic]] objectives of the organisation
+- While [[CSR strategy]] is simple the plans the organisation to carry down

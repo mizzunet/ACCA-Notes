@@ -1,0 +1,2 @@
+- When net assets of subsidiary is greater than [[Fair value]] of consideration paid to acquire, rising negative [[Goodwill]]. This is due to bargaining power of parent
+- Negative goodwill is income for parent and is shown on WN5 and [[Consolidated SOPL]] 

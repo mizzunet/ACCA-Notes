@@ -1,0 +1,1 @@
+- Intangible asset is a non-current [[Asset|asset]] without **a physical existence**

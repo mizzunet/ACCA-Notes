@@ -1,0 +1,25 @@
+- Cultural web is to analyse the culture of a organisation 
+- Factors within organisations which influence/indicate [[Culture|culture]]
+- The paradigm (SPROCS) #mnemo
+	- 1. Stories
+		- **Traditions**
+		- Past events
+		- Heroes or villains
+	- 2. Symbols
+		- Identifications of the organisations 
+		- **Logos**, tag lines, dress codes etc
+	- 3. Power structures
+		- **Attitudes** or approaches of management
+		- It could formal or formal
+	- 4. Organisational structures 
+		- How **[[Hierarchy|hierarchy]]** is in the organisation
+		- Is it tall or flat?
+	- 5. Control systems
+		- How employees are controlled? 
+			- Is it for quality or cost focused?
+			- Through reward style or punishment style?
+		- Centralised or decentralised
+	- 6. Rituals & routines
+		- **Practice** and norms
+		- Daily routine in the organisations 
+		- [[Ex.]] lunch brake at 1pm, every employees' birthday is celebrated, overtime

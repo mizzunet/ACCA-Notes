@@ -1,0 +1,3 @@
+- [[Joint arrangement]] where each party has right to assets and obligations for liabilities, each for certain %. Still decisions are taken unanimously. No separate entity is created
+- Accounting treatment
+	- All items such as [[Revenue]], costs, assets and liabilities at the percentage added the individual accounts

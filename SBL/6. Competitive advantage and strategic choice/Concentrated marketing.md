@@ -1,0 +1,3 @@
+- Concentrated marketing is introducing a product for particular segment only.
+- This is unlike [[Differentiated marketing]] which introduces product for each segments with differences
+- This is one of the [[Types of marketing]] 

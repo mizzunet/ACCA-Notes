@@ -1,0 +1,7 @@
+- PIRATE
+- P - Probable [[Economic benefits]]
+- I - Intended to sale
+- R - 
+- A - 
+- T - 
+- E - 

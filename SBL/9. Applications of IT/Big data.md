@@ -1,0 +1,4 @@
+- Traditionally organisations collected data of transaction data (i.e. structured data)
+- Big data is extremely large collections of data (**structured and unstructured**) that can be analysed for **identify trends and patterns** like customers' **habits and behaviour**
+- ![[Features of big data]]
+- ![[Threats of big data]]

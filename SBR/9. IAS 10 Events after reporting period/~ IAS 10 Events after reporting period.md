@@ -1,0 +1,10 @@
+- Events after reporting period are transaction taken place after reporting period end but before issuing the FS to shareholders
+	- These transactions can be adjusting or non-adjusting
+- Adjusted events
+	- The FS has to be adjusted for these events even though they are taken place in next accounting year
+- Non-adjusting events
+	- Nothing to do over them
+	- Transactions are
+		- Customer bankrupted
+		- Court order for settlement which the company had provisioned
+		- Discovered that [[NRV]] of inventory is lower

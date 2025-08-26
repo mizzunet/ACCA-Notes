@@ -1,0 +1,17 @@
+- Acquiring a subsidiary by step by step
+- There are cases
+	- 1. [[Associate]] to subsidiary 
+		- The investment in associate should derecognised and subsidiary (all the workings [[Goodwill]], [[NCI]] and add assets and liabilities) should recognised
+			- The [[Fair value]] of consideration in W3 Goodwill of [[Consolidated SOFP]] should have all the consideration including it paid to acquire associate initially
+		- There may be profit of step acquisition to be credit to [[SOPL]] 
+		- Any gain [[Other comprehensive income|OCI]] to be transferred to 'Retained earnings'
+	- 2. [[Financial asset of equity instrument]] to associate 
+		- Derecognise financial asset
+		- Recognise 'Investment in associate' in fair value there would profit or loss to show in [[SOPL]] 
+			- Also, add the further investment cost to investment account
+	- 3. Associate to subsidiary TODO
+		- There may be profit of step acquisition to be credit to [[Consolidated SOPL]] 
+	- 4. Increase holding in subsidiary 
+		- Reduce NCI in consolidated [[SOFP]] 
+			- The value of NCI being reduced can be finding out % of NCI [[Carrying amount]]
+		- Gain or loss is unrealised and sent to OCI

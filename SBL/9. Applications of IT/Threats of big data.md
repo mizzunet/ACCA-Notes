@@ -1,0 +1,3 @@
+- There are threats of [[Big data]] 
+	- 1. Storage
+	- 2. Cost

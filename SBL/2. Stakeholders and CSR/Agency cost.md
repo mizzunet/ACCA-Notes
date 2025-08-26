@@ -1,0 +1,5 @@
+- [[Agency]] costs are costs incurred by remuneration, principal for remuneration, monitoring agent because of lack of trust or [[Agency conflict]]
+- [[Ex.]]  remuneration packages for directors, external audit fees, appointment costs
+- Other agency cost can be classified into **two**
+	- 1. Monitoring costs to deal with [[Agency conflict|Agency problem]] by appointing [[NED]]s to monitor [[ED]]s
+	- 2. Residual costs (loss incurred by act of agent though they are best interest of agent??)

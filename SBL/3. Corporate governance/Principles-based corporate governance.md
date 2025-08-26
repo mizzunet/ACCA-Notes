@@ -1,0 +1,1 @@
+-          The company or countries those follow this type, they should comply or explain (why can’t follow, the corporate governance (like guidelines, pattumenkil follow cheyyaam)

@@ -1,0 +1,16 @@
+- [[Ethics]] might be different for each person. Hence, [[ACCA]] code of ethics that the members must follow
+- Code of ethics (PICOP) #mnemo 
+	- 1. Professional behaviour
+		- To act in a way not 
+	- 2. Integrity
+		- Be honest, truthful
+	- 3. Confidentiality
+		- **Must not disclose** company's insider information
+			- There are two exemptions to disclose
+				- 1. Legal obligation
+				- 2. For public interest
+	- 4. Objectivity
+		- Be unbiased on decision making
+	- 5. Professional competence and due care
+		- Be **up to date** in the profession and **act with** the due **care**
+- There are [[Threats to professional ethics]]

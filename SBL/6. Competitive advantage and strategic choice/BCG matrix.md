@@ -1,0 +1,9 @@
+- BCG is technique that can be used when deciding [[Corporate parenting]] 
+- 1. **Star**: Highest market growth, highest market share
+	- Build [[Strategy]], as further growth is possible and need to have further market share
+- 2. **Question mark**: Highest market growth, lowest market share
+	- Harvest strategy: Either invest or drop. It's up to the company
+- 3. **Cash cow**: Lowest market growth, highest market share
+	- Hold: No need to invest further. Sustain current business and generate maximum profit
+- 4. **Dog**: Lowest market growth, lowest market share
+	- Divest: Should not invest. Withdraw current investments

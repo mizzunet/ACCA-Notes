@@ -1,0 +1,7 @@
+- Three situations of derecognition of [[Debt financial instrument]]
+	- 1. Exercised
+	- 2. Lapsed (bankrupted)
+	- 3. Risk and rewards transferred (sold)
+	- *If the method was [[FVOCI]], any gain should **transferred to [[SOPL]]** on derecognition* 
+- One case of derecognition of [[Equity financial instrument]] is share disposal
+	- If the method was [[FVOCI]], any gain should **transferred to 'Retained earnings', not [[SOPL]]** on derecognition

@@ -1,0 +1,7 @@
+- It type of [[Share based payment]] that entity buys goods or services and settled by cash on the basis of share price
+- Also called Share Appreciated Right (SAR), 
+- Exercise of the right
+	- There will a **period**, after vesting date, in which the employee **can exercise** the right **any time in between**  
+	- But, the **cash is settled** for the intrinsic value (decided by company) **at the point of exercise, not fair value**
+	- Though, the **'Reserve' is always** recorded and adjusted **at fair value not intrinsic value**
+	- **At exercise**, the **'Reserve' has to be adjusted** at fair value at the date of exercise for the remaining employees

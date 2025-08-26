@@ -1,0 +1,4 @@
+- Criteria for presenting [[Provision]]
+	- 1. Present obligations (legal or constructive)
+	- 2. Probable economic outflow
+	- 3. Reliable estimate of obligations 

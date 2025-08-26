@@ -1,0 +1,17 @@
+- Rational model, by JSW, is to implement [[strategies]]
+- There are **three** stages in [[strategic]] planning
+	- 1. [[Strategic position analysis]]
+		- Review strategic position of
+			- a. Current position of
+				- [[External environment]]
+				- **Internal** resources 
+			- b. Mission
+				- **Expectations** of key **[[stakeholders]]** 
+	- 2. Strategic choice
+		- **Generate** all possible ways to reach the mission 
+		- **Analyse** pros and cons of each such possibilities
+		- **Choose** best course of action
+	- 3. Strategy into action 
+		- Implement the selection action
+		- Monitor the results
+		- Amend strategies if required

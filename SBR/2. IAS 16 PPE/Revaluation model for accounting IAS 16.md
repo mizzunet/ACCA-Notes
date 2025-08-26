@@ -1,0 +1,11 @@
+- Initially measured at cost
+- The [[Depreciable amount]] for next period will be changed after revaluation
+	- The new [[Depreciable amount]] is calculated based on revalued amount
+- At each period end, the [[asset]] is revalued
+	- Revaluation gain
+		- Any revaluation gain is **unrealised income**
+		- it should be shown in [[OCI]]
+	- Revaluation loss
+		- Any revaluation loss is **realised expense**
+		- It should be shown in [[OCI]] to the extent of previous gain and rest is in [[SOPL]]
+- Related model: [[Cost model for accounting IAS 16]]

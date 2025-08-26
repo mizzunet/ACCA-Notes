@@ -1,0 +1,29 @@
+- Stages a [[Business project]] go through
+	- 1. **Project initiation**
+		- Project need board approval of 
+		- Documents provided to board regarding project
+			- a. Project Initiation Document ![[Project Initiation Document]]
+			- b. Project charter ![[Project charter]]
+			- c. Benefit realisation plan ![[Benefit realisation plan]]
+	- 2. **Planning**
+		- The planning is how should the project be ran
+		- A document **PROJECT PLAN** is made up that includes
+			- Detailed planning of all activities within project
+	- 3. **Execution and control**
+		- Implementation of plan and control
+		- **PROGRESS REPORT** is made at this stage
+			- Regular meetings held
+			- Monitor WIP
+			- Project issues
+	- 4. **Completion**
+		- Handing the project over to users
+		- This stage includes
+			- Training and testing of users
+			- Feedback from users
+		- Documents at this stage
+			- a. Post project review
+				- Immediately after project on 'has project carried down according to plan for cost, time etc?'
+			- b. Post implementation review 
+				- After implementation, review on whether the project outcome/objective is met
+			- c. Benefit realisation review
+				- Comparison of benefits expected (Benefit realisation plan) and actual benefits
